@@ -1,0 +1,155 @@
+p, h {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: white;
+}
+.parent-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+}
+.container-1 {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+.student-details {
+    display: flex;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    padding:;
+    gap: 15px;
+}
+#logo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.student-information {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.student-information-1 {
+    margin-bottom: -20px;
+}
+.name {
+	margin-bottom: 0;
+    color: gray;
+}
+.current-semester-information {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    padding: 0px 15px;
+    border-radius: 15px;
+}
+.container-2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 13px;
+}
+.semester-fees {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    padding: 10px 15px;
+    width: 400px;
+}
+
+.school-fees {
+    display: flex;
+    justify-content: space-between;
+}
+.completed {
+    background-color: #765d67;
+    color: lightblue;
+    border-radius: 20px;
+    padding: 3px 6px;
+}
+.pending {
+    background-color: #4b2138;
+    color: #fccf3a;
+    border-radius: 30px;
+    padding: 6px 9px;
+}
+.button {
+    height: 35px;
+    width: 80px;
+    border-radius: 30px;
+    border: none;
+    background-color: #bc1888;
+    margin-bottom: 40px;
+}
+.button a {
+    text-decoration: none;
+    color: white;
+}
+.button:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: #765d67;
+}
+.container-3 {
+    display: flex;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    padding: 30px 30px;
+    height: 300px;
+    width: 330px;
+}
+.container {
+    width: 500px;
+    gap: 100px;
+    }
+.assessment {
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+#progress {
+     margin-bottom: 20px;
+     width: 130px;
+}
+@media (max-width: 767px) {
+    .student-details {
+        flex-direction: column;
+        width: 350px;
+    }
+    .student-information {
+        flex-direction: column;
+        flex-wrap: wrap;
+        padding: 5px 10px;
+        width: 90%;
+    }
+    .current-semester-information {
+        width: 100%;
+    }
+    .container-1 {
+        flex-direction: column;
+        padding: 0 5px;
+
+    }
+    .container-2 {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .semester-fees {
+        width: 100%;
+        margin: 5px 0px;
+    }
+    .container-3 {
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+       
+    }
+}

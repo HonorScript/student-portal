@@ -1,0 +1,138 @@
+p, h {
+    font-family: Arial, Helvetica, sans-serif
+}
+body {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: white;
+}
+.parent-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    box-shadow: 0 2px 12px rgba (0, 0, 0, 0.8);
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    padding: 10px 15px;
+    gap: 20px;
+    width: 350px;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-betwee;
+    gap: 200px;
+    margin-bottom: 0;
+}
+.logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+.time {
+    display: flex;
+    gap: 2px;
+}
+.hour {
+    background-color: black;
+    font-size: 20px;
+    border-radius: 5px;
+    width: 15px;
+    text-align: center;
+    
+}
+.card-number {
+    font-size: 23px;
+    margin-bottom: 0;
+    margin-top: 20px;
+}
+.enter-the {
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 0;
+    color: rgb(199, 193, 193);
+}
+.input-1 {
+    width: 320px;
+    height: 25px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: black;
+    margin-bottom: 0;
+    font-size: 20px;
+}
+.input-1::placeholder {
+    padding-left: 15px;
+    color: rgb(136, 133, 133);
+}
+.input-1:focus {
+    outline: none;
+}
+.input-2 {
+    width: 120px;
+    height: 25px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: black;
+    margin-bottom: 0;
+    font-size: 20px;
+}
+.input-2::placeholder {
+    text-align: center;
+    color: rgb(136, 133, 133);
+}
+.input-2:focus {
+    outline: none;
+}
+.double-input {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: -10px;
+}
+.strong {
+    font-size: 20px;
+    text-align: center;
+}
+.input-3 {
+    width: 320px;
+    height: 25px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: black;
+    margin-bottom: 0;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.input-3::placeholder {
+    padding-left: 15px;
+    color: rgb(136, 133, 133);
+}
+.input-3:focus {
+    outline: none;
+}
+.button {
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    border: none;
+    padding: 10px 20px;
+    width: 350px;
+    border-radius: 15px;
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+.button a {
+    text-decoration: none;
+    color: white;
+}
